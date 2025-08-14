@@ -1,0 +1,26 @@
+{
+  "id": "modern-gradient",
+  "displayName": "Modern Gradient Theme",
+  "fonts": {
+    "heading": "system-ui, -apple-system, sans-serif",
+    "body": "system-ui, -apple-system, sans-serif",
+    "mono": "ui-monospace, monospace"
+  },
+  "colors": {
+    "primary": "#6366f1",
+    "secondary": "#64748b",
+    "accent": "#06b6d4",
+    "background": "#fafbfc",
+    "muted": "#f1f5f9"
+  },
+  "logos": {
+    "dark": "/brands/modern-gradient/logo-dark.svg",
+    "light": "/brands/modern-gradient/logo-light.svg"
+  },
+  "spacing": {
+    "small": 8,
+    "medium": 16,
+    "large": 24
+  },
+  "chartSeriesPalette": ["#6366f1", "#8b5cf6", "#06b6d4", "#10b981", "#f59e0b"]
+}

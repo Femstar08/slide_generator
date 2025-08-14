@@ -1,0 +1,26 @@
+{
+  "id": "corporate-blue",
+  "displayName": "Corporate Blue Theme",
+  "fonts": {
+    "heading": "system-ui",
+    "body": "system-ui",
+    "mono": "monospace"
+  },
+  "colors": {
+    "primary": "#2563eb",
+    "secondary": "#64748b",
+    "accent": "#10b981",
+    "background": "#ffffff",
+    "muted": "#f8fafc"
+  },
+  "logos": {
+    "dark": "/brands/corporate-blue/logo-dark.svg",
+    "light": "/brands/corporate-blue/logo-light.svg"
+  },
+  "spacing": {
+    "small": 8,
+    "medium": 16,
+    "large": 24
+  },
+  "chartSeriesPalette": ["#2563eb", "#10b981", "#f59e0b", "#ef4444", "#8b5cf6"]
+}

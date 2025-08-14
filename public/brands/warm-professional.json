@@ -1,0 +1,26 @@
+{
+  "id": "warm-professional",
+  "displayName": "Warm Professional Theme",
+  "fonts": {
+    "heading": "system-ui, -apple-system, sans-serif",
+    "body": "system-ui, -apple-system, sans-serif",
+    "mono": "ui-monospace, monospace"
+  },
+  "colors": {
+    "primary": "#f59e0b",
+    "secondary": "#78716c",
+    "accent": "#059669",
+    "background": "#fffbeb",
+    "muted": "#fef3c7"
+  },
+  "logos": {
+    "dark": "/brands/warm-professional/logo-dark.svg",
+    "light": "/brands/warm-professional/logo-light.svg"
+  },
+  "spacing": {
+    "small": 8,
+    "medium": 16,
+    "large": 24
+  },
+  "chartSeriesPalette": ["#f59e0b", "#d97706", "#059669", "#dc2626", "#7c3aed"]
+}
